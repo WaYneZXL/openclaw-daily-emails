@@ -1,0 +1,21 @@
+{
+  "notes": "Examples only. Paste the payload.message into OpenClaw cron add/update.",
+  "tiktok_connectors": {
+    "schedule": {"kind": "cron", "expr": "0 9 * * *", "tz": "America/Los_Angeles"},
+    "sessionTarget": "isolated",
+    "payload": {
+      "kind": "agentTurn",
+      "timeoutSeconds": 1500,
+      "message": "<paste prompts/tiktok_connectors_digest.md content here>"
+    }
+  },
+  "tiktok_affiliate_tools": {
+    "schedule": {"kind": "cron", "expr": "0 9 * * *", "tz": "America/Los_Angeles"},
+    "sessionTarget": "isolated",
+    "payload": {
+      "kind": "agentTurn",
+      "timeoutSeconds": 1500,
+      "message": "<paste prompts/tiktok_affiliate_tools_digest.md content here>"
+    }
+  }
+}
